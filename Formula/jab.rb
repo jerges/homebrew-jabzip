@@ -1,7 +1,6 @@
 class Jab < Formula
   desc "Command line of jabzip: make and open .jab archives"
   homepage "https://jabzip.roboteam.es"
-  version "0.1.0"
   license :cannot_represent
 
   on_macos do
