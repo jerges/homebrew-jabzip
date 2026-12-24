@@ -4,14 +4,14 @@ class Jab < Formula
   license :cannot_represent
 
   on_macos do
-    url "https://jabzip.roboteam.es/downloads/0.5.0/jab-macos-universal.tar.gz"
-    sha256 "23e9eb4d685e016d63493b69f674ce54e468e48122211f8451fb5ada0f8cdc54"
+    url "https://jabzip.roboteam.es/downloads/0.6.0/jab-macos-universal.tar.gz"
+    sha256 "45874b7793034a6f28fdf4ef7930c18f4dbe3130dad39277b0a14a71ad19225b"
   end
 
   on_linux do
     on_intel do
-      url "https://jabzip.roboteam.es/downloads/0.5.0/jab-linux-x64.tar.gz"
-      sha256 "b3ae9b8b2500426d64e52bb0c5fe261c707666d64da65a3a60c13dfa7381815d"
+      url "https://jabzip.roboteam.es/downloads/0.6.0/jab-linux-x64.tar.gz"
+      sha256 "a8ef099b83e9720a7cf814f90620079d1f635a6abcd0cf955b36c459332c5155"
     end
   end
 
